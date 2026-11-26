@@ -513,7 +513,7 @@
     Apple's handling of it is covered by Apple's privacy policy.
   </p>
   <p>
-    <strong>Apple Push Notification service.</strong> Your morning notifications are sent by our server through Apple's push service, using your phone's push notification token (section 2.1). The text of each one passes through Apple's servers on its way to your phone: the Readiness notification carries Red's one-sentence read of your readiness for the day (for example "You're good to go, solid sleep and HRV right on your normal."), and the Today notification carries the title of today's session and its short note (for example "Easy run · 30 min, keep it conversational"). If your phone is off or offline, Apple holds the notification until it can deliver it, for at most 6 hours. Like any notification, they show on your lock screen, where anyone holding your phone can read them, unless you change Show Previews for Red Wellness in iOS Settings, Notifications. You can switch either one off in Red Wellness's Settings, Notifications, or turn off all of Red Wellness's notifications in iOS Settings. Three other kinds of notification are sent the same way. Training together alerts (section 6.2) carry a training partner's display name and what that section lists, for example "Sam just completed a 14 km run at 5:30 pace", or say that a shared goal ended or that someone left it. A friend request notification carries the display name of the person who added you, for example "Sam wants to connect. Accepting shares nothing by itself." The notification that a new plan is ready to review says only that. Apple holds each of these for at most 24 hours. You can switch off training together alerts and friend request notifications on a phone with Friend alerts in Red Wellness's Settings, Notifications. Red Wellness's other notifications are still made on your phone and do not go through Apple's push service.
+    <strong>Apple Push Notification service.</strong> Your morning notifications are sent by our server through Apple's push service, using your phone's push notification token (section 2.1). The text of each one passes through Apple's servers on its way to your phone: the Readiness notification carries Red's one-sentence read of your readiness for the day (for example "You're good to go, solid sleep and HRV right on your normal."), and the Today notification carries the title of today's session and its short note (for example "Easy run · 30 min, keep it conversational"). If your phone is off or offline, Apple holds the notification until it can deliver it, for at most 6 hours. Like any notification, they show on your lock screen, where anyone holding your phone can read them, unless you change Show Previews for Red Wellness in iOS Settings, Notifications. You can switch either one off in Red Wellness's Settings, Notifications, or turn off all of Red Wellness's notifications in iOS Settings. Three other kinds of notification are sent the same way. Training together alerts (section 6.2) carry a training partner's display name and what that section lists, for example "Sam just completed a 14 km run at 5:30 pace", or say that a shared goal ended or that someone left it. A friend request notification carries the display name of the person who added you, for example "Sam wants to connect." The notification that a new plan is ready to review says only that. Apple holds each of these for at most 24 hours. You can switch off training together alerts and friend request notifications on a phone with Friend alerts in Red Wellness's Settings, Notifications. Red Wellness's other notifications are still made on your phone and do not go through Apple's push service.
   </p>
 
   <h3>5.2 Your consent to sending data overseas</h3>
@@ -604,18 +604,20 @@
   <p>
     You add a friend by exchanging friend codes; there is no public search.
     Once you are friends, each of you sees the other's display name. For each
-    friend separately you choose what they can see, using three switches that
-    all start off:
+    friend separately you choose what they can see, using three switches.
+    When you add or accept a friend, all three start on (in versions of the
+    app from before 27 November 2026 they start off), and you can turn any of
+    them off at any time:
   </p>
   <ul>
-    <li><strong>My training:</strong> the title of each day's session in your current week, such as "Run ~8 km" or "Rest", and the name of your training goal.</li>
+    <li><strong>My training:</strong> the title of each day's session in your current week, such as "Run ~8 km" or "Rest", any 500 m split you typed for a rower or ski piece that day, and the name of your training goal.</li>
     <li><strong>My readiness:</strong> your readiness score, a number from 0 to 100, and the day it is from.</li>
     <li><strong>My fuel:</strong> your fuel score, a number from 0 to 100, and the day it is from.</li>
   </ul>
   <p>
     A friend never sees Red Wellness's written summaries, the notes in your
     plan, the health numbers behind your scores, your chat, notes, check-ins,
-    documents or setup answers, or anything outside the switches you turn on.
+    documents or setup answers, or anything outside the switches that are on.
     Your readiness and fuel scores are worked out on your phone. A friend sees
     one only while you share it with them: for that, your phone sends the
     current score, and we keep the latest one and delete it when no friend can
