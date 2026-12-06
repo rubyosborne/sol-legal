@@ -100,7 +100,7 @@
   <a class="back" href="index.html">&larr; Red Wellness legal</a>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 2026-12-06</p>
+  <p class="updated">Last updated: 2026-12-07</p>
 
   <div class="summary">
     <h2>The short version</h2>
@@ -112,6 +112,7 @@
       <li>Emails you send us (to support@, hello@ or privacy@) are forwarded by Cloudflare and stored in Google's Gmail, which keeps mail in the United States and other countries.</li>
       <li>To write your plans, briefs, monthly reports and chat replies, Red Wellness sends the information needed to <strong>Anthropic</strong>, a US company, whose Claude AI models do the writing. Anthropic stores it in the United States and may process it in other countries. This includes health information, such as anything you tell Red Wellness about injuries, conditions or medications, a rehab or physio programme you add, things you choose to log such as alcohol, medication taken or the supplements you take, and the text of lab results you add. Anthropic <strong>does not train its models on that information</strong> and deletes it within 30 days, with limited exceptions explained in section 5.</li>
       <li>If you turn on weather, your phone sends its approximate location straight to Apple Weather for the forecast. Red Wellness never receives or stores your location.</li>
+      <li>If you run a Hyrox simulation outside with Red on your Apple Watch, your watch uses its GPS during the race to measure how far each run is. Only each run's distance is kept, never where you were.</li>
       <li>Red keeps a short list of things you've told it so it can coach you better. You can see and delete it in Settings, What Red remembers.</li>
       <li>If you choose things to log, such as sauna or eating late, Red Wellness looks for patterns between them and your own sleep, recovery and training, only ever in your own data. Friends never see them.</li>
       <li>If you use tapping or meditation, Red Wellness keeps your sessions, including what you type in them, until you delete them. What you type in a session never goes to the AI or into our server logs. The topics you give a session go to Anthropic only if you choose that.</li>
@@ -268,7 +269,8 @@
     a workout, so don't run another workout app at the same time. While it
     records, your watch reads your heart rate and active energy to measure
     the workout. At the end it saves the simulation to Apple Health as one
-    workout (high intensity interval training, indoors), from your start to
+    workout (high intensity interval training, indoors, or outdoors if you
+    said your runs are outside), from your start to
     your finish with your pauses. The workout includes the heart rate and
     active energy your watch measured, any other readings Apple Watch adds
     to a workout, and one part for each run, Roxzone and station, named
@@ -279,12 +281,25 @@
     simulation, the workout isn't saved, though heart rate and energy your
     watch already measured may already be in Apple Health.
     <br><br>
+    Before each simulation you say whether your runs are on a treadmill or
+    outside, and your phone keeps your answer for next time. To show your
+    pace during each run, Red on your watch measures how far you go: outside
+    with your watch's GPS (it asks for your location the first time), on a
+    treadmill with your watch's step count (it asks for motion and fitness
+    access the first time). Only while a simulation is on, and paused time
+    doesn't count. Your location is used on your watch only to add up the
+    distance: it isn't saved on your watch, and your route is never kept or
+    sent anywhere, not even to your phone. If you say no, the simulation
+    works as before without a pace. When a run ends, your watch sends your
+    phone that run's distance in metres.
+    <br><br>
     Your phone and watch talk directly through Apple's watch connection, and
     nothing goes from your watch to Red Wellness's server. Your phone sends
     your watch the simulation (your division, the times of each part, your
     pauses and where you are) and the words to show for it. Your watch sends
-    your phone each tap with the time you made it. Your watch keeps one file
-    with the simulation, any taps your phone hasn't received yet and the
+    your phone each tap with the time you made it, and each run's distance.
+    Your watch keeps one file with the simulation, any taps and run
+    distances your phone hasn't received yet and the
     time of your phone's last message, so a tap made while your phone is out
     of reach still counts. The file holds no health readings. It's cleared,
     apart from that time, when you close your times on either device and
@@ -303,7 +318,7 @@
     <li><strong>Chat.</strong> Your messages to Red and Red's replies, including the recent conversation and a summary of your current numbers that the app attaches so Red can answer in context.</li>
     <li><strong>Food logs.</strong> What you type or say about a meal, the barcode numbers of products you scan, and the foods, amounts and nutrients you confirm.</li>
     <li><strong>Foods and recipes you save</strong>, such as a product typed or photographed from its label, a meal you saved (including a meal saved as a recipe), or a recipe: the names and nutrition you enter, a recipe's ingredients and servings, a barcode number if you add one, and which foods you mark as favourites. They are only visible to you, they are kept until you delete them or your account, and they are included in Download my data.</li>
-    <li><strong>Training logs and check-ins</strong>, such as sessions, the weight and reps you log for each set, loads, lifts, a pace or time you type for a run, a 500 m split you type for a rower or ski piece, the times the app records when you run a Hyrox simulation (your total, each run and station, each Roxzone and the Roxzone total, your own share of each station in doubles, and where you stopped if you ended early), how a session went, a pain score and where it hurts. There is no longer a daily "took my supplements" check-in; supplements you add to the things you choose to log are kept by name, below (Red Wellness does not record doses). A supplements yes from before the check-in was removed stays in your history and in Download my data.</li>
+    <li><strong>Training logs and check-ins</strong>, such as sessions, the weight and reps you log for each set, loads, lifts, a pace or time you type for a run, a 500 m split you type for a rower or ski piece, the times the app records when you run a Hyrox simulation (your total, each run and station, each Roxzone and the Roxzone total, your own share of each station in doubles, where you stopped if you ended early, whether your runs were on a treadmill or outside, and each run's distance in metres if Red on your Apple Watch measured it, from which the app works out your pace), how a session went, a pain score and where it hurts. There is no longer a daily "took my supplements" check-in; supplements you add to the things you choose to log are kept by name, below (Red Wellness does not record doses). A supplements yes from before the check-in was removed stays in your history and in Download my data.</li>
     <li><strong>Notes and goal requests</strong> you send to Red Wellness in your own words.</li>
     <li><strong>Training plans</strong> you paste or upload, and what you tell Red Wellness when it interviews you about a plan (including baseline paces and longest run).</li>
     <li><strong>Your answers when you make a training plan in the app</strong>: the goal you pick and its details (such as a race distance, date and target time, or a lift and target weight), how many sessions you want a week, your long session day, any other sport or class and its days, your favourite exercises, the equipment you have and don't have, your experience and roughly how much you train now, and, if you choose, the days you usually wash your hair, so sweaty sessions can go on those days. They are kept with your training setup, you change them by making your plan again, and they are read by the AI with the rest of your training setup when it writes your plan (section 5.1).</li>
@@ -392,7 +407,7 @@
 
   <h3>2.9 What Red Wellness does not collect</h3>
   <ul>
-    <li>No contacts or photo library access, and no location except the approximate location your phone sends straight to Apple for the weather, if you turn it on (section 2.8). (When you add a document, you pick the single file yourself.)</li>
+    <li>No contacts or photo library access, and no location except the approximate location your phone sends straight to Apple for the weather, if you turn it on (section 2.8), and the GPS Red on your Apple Watch uses during an outside Hyrox simulation to measure each run's distance, which never leaves your watch (section 2.3). (When you add a document, you pick the single file yourself.)</li>
     <li>No camera images. Red Wellness uses your camera only to scan a food barcode, to photograph a food's nutrition label, or to scan a paper rehab or physio programme, and only while you are doing it. The image is read on your phone and is never saved or sent anywhere. Only the barcode number, the nutrition values you check and save, or the programme text you check and save (with identifying details removed) go to Red Wellness's server.</li>
     <li>No advertising identifier, device fingerprinting or cross-app tracking.</li>
     <li>No analytics, crash-reporting or advertising tools from other companies.</li>
