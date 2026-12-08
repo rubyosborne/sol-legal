@@ -162,8 +162,9 @@
     <li>if you track your cycle, the period flow and symptoms you logged, or that Apple Health holds for those days, in the last three days (each with how strong it was, and any symptom names you added), and patterns about your period or a symptom. Red is told never to name a symptom in a notification;</li>
     <li>if you track your cycle, the phase estimates Red Wellness works out from your temperature (your phase, the coming phases and next period estimate, and whether your temperature came back down with no period logged). If you told us your cycle is affected by hormonal contraception, Red instead sees that your phases are not predicted and the date of the last period you logged, and it is told not to mention contraception;</li>
     <li>if the app gave you a heads-up that you may be getting sick, that it did, which overnight signals were up and your answer to "Feeling unwell?";</li>
-    <li>your chat messages, and with each chat reply your workouts from the last 28 days, your recent lift, rower, SkiErg and Hyrox simulation results and the opening of your latest monthly report, so Red can answer questions about how your training has gone;</li>
+    <li>your chat messages, and with each chat reply your messages and Red's replies from the 3 days before today (so Red can follow up on what you told it), your workouts from the last 28 days, your recent lift, rower, SkiErg and Hyrox simulation results and the opening of your latest monthly report, so Red can answer questions about how your training has gone;</li>
     <li>the short list of things Red remembers about you (see <a href="#memory">What the AI remembers</a>);</li>
+    <li>once a week, for your weekly plan, your chat messages and Red's replies from the past 7 days, so Red can sort what is worth keeping (see <a href="#memory">What the AI remembers</a>);</li>
     <li>Red's own earlier plans and briefs, its coaching decisions from recent weeks (one short line each), the standing coaching rules it keeps for you and a short weekly note of what earlier coaching decisions taught it (up to a year of notes, sent with plans, briefs, reports and chat replies), so its advice stays consistent;</li>
     <li>for the monthly report, the text of lab results or scans you add, with identifying details removed on your phone first;</li>
     <li>if you train together with someone, the goal's name, the display names of the people you train with and, if you follow the owner's weekly pattern, the kinds of sessions on the owner's days and the exercises in them (movements, sets and reps, and how each session is laid out; never the owner's weights, paces or heart rates). If you own the goal, this means the kinds and exercises of your sessions are sent when the week of a member who follows your pattern is built.</li>
@@ -206,8 +207,19 @@
     is sent to Claude with each plan, brief, report and chat reply.
   </p>
   <p>
+    Each chat reply also reads your last 3 days of chat, so Red can follow
+    up on what you said, such as a knee that felt off yesterday. Once a week,
+    when Red builds your weekly plan, it reads the past 7 days of chat and
+    sorts what is worth keeping: a lasting fact about you goes on the list
+    above, a lasting coaching rule goes on its coaching rules, and anything
+    else that matters for your coaching, such as pain, an injury or an
+    illness you mentioned only in chat, goes in its weekly note. Everything
+    else is let go. Chat itself is kept for 7 days.
+  </p>
+  <p>
     You can see the list and delete any item, or all of it, in Settings,
-    What Red remembers. Deleting your account deletes it too.
+    What Red remembers. The coaching rules and weekly notes are there too,
+    and you can delete any of them. Deleting your account deletes them all.
   </p>
 
   <h2 id="overseas">Sending your data overseas</h2>

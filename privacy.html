@@ -113,7 +113,7 @@
       <li>To write your plans, briefs, monthly reports and chat replies, Red Wellness sends the information needed to <strong>Anthropic</strong>, a US company, whose Claude AI models do the writing. Anthropic stores it in the United States and may process it in other countries. This includes health information, such as anything you tell Red Wellness about injuries, conditions or medications, a rehab or physio programme you add, things you choose to log such as alcohol, medication taken or the supplements you take, and the text of lab results you add. Anthropic <strong>does not train its models on that information</strong> and deletes it within 30 days, with limited exceptions explained in section 5.</li>
       <li>If you turn on weather, your phone sends its approximate location straight to Apple Weather for the forecast. Red Wellness never receives or stores your location.</li>
       <li>If you run a Hyrox simulation outside with Red on your Apple Watch, your watch uses its GPS during the race to measure how far each run is. Only each run's distance is kept, never where you were.</li>
-      <li>Red keeps a short list of things you've told it so it can coach you better. You can see and delete it in Settings, What Red remembers.</li>
+      <li>Red keeps a short list of things you've told it so it can coach you better, along with its coaching rules for you and a short weekly note of what earlier weeks taught it. You can see and delete them in Settings, What Red remembers. Chat replies read your last 3 days of chat, and once a week Red reads the past week's chat to sort what to keep.</li>
       <li>If you choose things to log, such as sauna or eating late, Red Wellness looks for patterns between them and your own sleep, recovery and training, only ever in your own data. Friends never see them.</li>
       <li>If you use tapping or meditation, Red Wellness keeps your sessions, including what you type in them, until you delete them. What you type in a session never goes to the AI or into our server logs. The topics you give a session go to Anthropic only if you choose that.</li>
       <li>If you add friends or train together, other Red Wellness users see what section 6 describes, and nothing more. In a training-together goal this includes members who are not your friends.</li>
@@ -367,6 +367,17 @@
     5.1). You can see and delete any item, or the whole list, in Settings,
     What Red remembers.
   </p>
+  <p>
+    <strong>Your week's chat, sorted once a week.</strong> When Red builds
+    your weekly plan, it reads your chat messages and its replies from the
+    past 7 days and sorts what is worth keeping: a lasting fact or preference
+    about you goes on the What Red remembers list (up to 3 items a week, shown
+    there as "From the week's chat"), a lasting coaching rule goes on its
+    coaching rules, and anything else that matters for your coaching, such as
+    pain, an injury or an illness you mentioned only in chat, goes in its
+    weekly note. Everything else is let go. You can see and delete each
+    coaching rule and weekly note in Settings, What Red remembers.
+  </p>
 
   <h3>2.6 Information about you from other Red Wellness users</h3>
   <p>
@@ -509,8 +520,9 @@
     <li>your notes, goal requests, check-ins and pain entries;</li>
     <li>the things you choose to log, your list of them, your "How was today?" ratings and the patterns Red Wellness's software found in your own data (its sentences and numbers, minus any you hid), including any you treat as sensitive such as alcohol, medication taken or a supplement: confirmed patterns for your brief and chat replies, so Red can answer from them and mention one when it fits that day, and confirmed patterns and early signs for your monthly report;</li>
     <li>from tapping and meditation sessions, numbers only: that you did a session, how strong the feeling was before and after, how many minutes it took, and which parts of the body you picked. Your topic names are sent too, but only if you answered yes to "Should Red see what your sessions are about?". Your setup statements, notes and anything else you type in a session are never sent;</li>
-    <li>your chat messages, with the summary of your current numbers the app attaches, and, so Red can answer questions about how your training has gone, your workouts from the last 28 days, your recent lift, rower, SkiErg and Hyrox simulation results, Red's coaching decisions from the last 14 days, its standing coaching rules for you, its weekly notes of what earlier coaching decisions taught it and the opening of your latest monthly report;</li>
+    <li>your chat messages, with the summary of your current numbers the app attaches, and your messages and Red's replies from the 3 days before today, so Red can follow up on what you told it, and, so Red can answer questions about how your training has gone, your workouts from the last 28 days, your recent lift, rower, SkiErg and Hyrox simulation results, Red's coaching decisions from the last 14 days, its standing coaching rules for you, its weekly notes of what earlier coaching decisions taught it and the opening of your latest monthly report;</li>
     <li>the short list of things Red remembers about you (section 2.5);</li>
+    <li>once a week, for your weekly plan, your chat messages and Red's replies from the past 7 days, so Red can sort what is worth keeping (section 2.5);</li>
     <li>Red's own earlier plans, briefs, reports and record of coaching decisions, its standing coaching rules for you, and its weekly notes of what earlier coaching decisions taught it (up to a year of notes), so it can stay consistent;</li>
     <li>for the monthly report, the values and <strong>the text read from your two most recent documents of each kind, with identifying details removed (section 2.4)</strong>, such as lab results and body-composition scans;</li>
     <li>for food logging, the text of what you ate and the names of up to 60 of your saved foods and recipes (names only, never their nutrition, other names or barcodes), so a food you describe differently can be matched to the one you saved, and for a recipe's ingredient list you say or type, only that list;</li>
@@ -757,8 +769,9 @@
   <ul>
     <li><strong>Account, setup answers, health history, logs, plans, reports, documents, injuries and rehab:</strong> until you delete your account or ask us to delete it.</li>
     <li><strong>What Red remembers:</strong> until you delete an item or the whole list in Settings, What Red remembers, or Red Wellness's weekly tidy removes it (merged with a similar item, or its time has passed). Removed when you delete your account.</li>
+    <li><strong>Coaching rules and weekly notes:</strong> a rule until Red retires it or you delete it, and a weekly note for up to a year or until you delete it, in Settings, What Red remembers. Removed when you delete your account.</li>
     <li><strong>Tapping and meditation sessions and topics:</strong> until you delete a session in the app, or your account.</li>
-    <li><strong>Chat history:</strong> 7 days, on our servers and on your phone. Our database deletes expired messages automatically, which can take a few more days.</li>
+    <li><strong>Chat history:</strong> 7 days, on our servers and on your phone. In that time Red reads it back for chat replies (the last 3 days) and once a week to sort what to keep (section 2.5). Our database deletes expired messages automatically, which can take a few more days.</li>
     <li><strong>Session tokens:</strong> until you sign out on that device or delete your account.</li>
     <li><strong>Sign in with Apple token:</strong> until you delete your account. Each sign-in replaces it with a new one.</li>
     <li><strong>App check key:</strong> until you delete your account, or 180 days after the app last used it.</li>
